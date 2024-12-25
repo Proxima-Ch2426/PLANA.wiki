@@ -1,19 +1,21 @@
 # DC-Y build and flight instructions
 ## Assembling
-1. Before placing the flaps on the body, press Shift-Q nine times, or just rotate the flaps 45° when placed on the node.
-2. Place the legs in the 4 holes on the bottom of the body.
-3. Place 4 _[WIP Vac engines]_ and 4 _[WIP ASL engines]_ on the circle of eight nodes at bottom.
+1. Attach the body to the nose, add a battery somewhere on the rocket, maybe in the payload bay.
+2. Place the legs and flaps on the body.
+3. Place 4 Vac engines and 4 ASL engine on the circle of eight nodes at bottom.
 4. Fill her up and you're ready to fly!
 
 ## Flight
-1. If you are using MechJeb, set the **Booster Pitch Rate to around 0.4-0.6°/s** and **limit acceleration to around 20-30m/s**.
-2. Ensure your **flaps' control authority is set to 0** before launch and **RCS authority is set to 10**.
-3. (optional) Cutoff the sea-level engines when acceleration gets too high.
-4. For entry, it is recommended to use MechJeb to hold attitude, set it to **Svel+ with a pitch of 10°**, change the **flaps' control authority back to 45°**.
-5. If you need to brake to slow down, ensure the **deploy limit is set between 7-10°**. S-turns can be done under 6km/s.
-6. When you are **below 70km** (or when the flaps start dancing), **disable the pitch and yaw thrusters**.
-7. At **about 10km**, slowly change the pitch from 10° to 20°, or you could try 30° if you re-enable the RCS and set it to full power.
-8. At **about 1km**, relight the sea-level engines, flip and burn, and touch down!
+1. If you are using MechJeb, set the **Booster Pitch Rate to around 0.6°/s**.
+2. Ensure your **flaps' pitch and yaw is disabled** before launch and **RCS authority is set to 25**.
+3. At around **50km, cutoff the sea level and extend the vacuum nozzles**. 
+- **(NOTE: The nozzle animation and engine config switch is separate, please use action groups to activate them at the same time!)**
+4. For entry, it is recommended to use MechJeb to hold attitude, set it to **Svel+ with a pitch of 10°**, change the **flaps' deploy angle to 40°**.
+5. S-turns can be done **under 6km/s**. (though I have never tried it lol)
+6. When you are **below 80km**, **disable the pitch and yaw thrusters**, you may need to manually stabilize the vehicle if it gets wobbly.
+7. When you are **under 3000m/s**, slowly change the **pitch from 10° to 5°**.
+8. When you are **under 15km**, slowly change the **pitch from 5° to 15°**.
+9. Flip the vehicle at **around 1km**, then turn n burn, good luck!
 
 Happy flying!
 
