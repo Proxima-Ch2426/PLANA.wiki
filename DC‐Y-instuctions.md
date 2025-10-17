@@ -7,7 +7,7 @@
 
 ## Payload capabilites (reusable)
 ### Stock scale:
-- ~9t if using the non aerospike engines
+- ~5t if using the non aerospike engines
 - ~10t if using the aerospike engine.
 
 ### Real scale:
@@ -21,10 +21,10 @@
 ## Flight profile
 ### Stock
 1. Ignite the engines and liftoff as per usual.
-2. If using the **bimodal engines**, switch to **vacuum mode** when your apoapsis is **60km**.
-3. **Switch off** the **sea-level engines** around **a minute after switching** modes.
+2. If using the **bimodal engines**, switch to **vacuum mode** when your apoapsis is **60-70km**.
+3. You can **switch off** the **sea-level engines** either immediately, a little later, or leave them on until orbit.
 4. You should now be in orbit.
-5. Once payload is deployed, you should have **around 600-800 m/s left**, this will be enough to de-orbit and land. If you have too much, dump until the required amount if not it may be unstable while reentering. If you have too little, pray.
+5. Once payload is deployed, you should have **around 500-800 m/s left**, this will be enough to de-orbit and land. If you have too much, dump until the required amount if not it may be unstable while reentering. If you have too little, pray.
 6. Before entry, **deploy the flaps** and turn the **authority limiter to 45°**.
 7. Point **prograde**, if using MechJeb, use SVEL+ and **set pitch to 5°**.
 8. **Keep this attitude** until you are **below 300m/s** after which you can **flip** around, preferably **set the flaps' authority back to 0** for a more stable descent.
@@ -35,11 +35,11 @@
 2. Lift of as per usual.
 3. If using bimodal engines, switch to **vacuum mode at 50km**, you have to **press the extend nozzle button manually**. ***WARNING: MECHJEB DOES NOT WORK WITH THE BIMODAL ENGINE CONFIGS, you may be required to fly manually at this point.***
 4. About **a minute after switching**, **shutdown the sea-level engines**.
-5. You should now be in orbit.
+5. **Manually pitch the vehicle** up or down until you **achieve orbit**, you may need to practice this part a little.
 6. After deploying your payload, **leave about 700 m/s** for deorbit and landing. Aim for a **periapsis of 0km**.
-7. To prepare for entry, **disable the RCS thruster you placed at the bottom**, and **disable the pitch and yaw RCS thrusters for the body**. Set the **flaps' authority limiter to 45°** and **deploy angle between 20-45°**. Ensure you are pointed **prograde**.
+7. To prepare for entry, **disable the RCS thrusters you placed at the bottom**, and **disable the pitch and yaw RCS thrusters for the body**. Set the **flaps' authority limiter to 45°** and **deploy angle between 20-45°**. Ensure you are pointed **prograde**.
 8. Upon entry, if using MechJeb, use SVEL+ and **set pitch to 5°**. **Turn on descent mode and set it to around 15-20%.** [Heres how a properly configured DCY looks like for reentry](https://imgur.com/a/Bw8vyuD)
-9. When **below 70km**, **disable the pitch and yaw RCS thrusters on the nose**, the flaps are now in control. Roll is still being provided by the RCS thrusters. If the vehicle is pitching up and down, adjust the descent mode until it is stable.
+9. When **below 65km**, **disable the pitch and yaw RCS thrusters on the nose**, the flaps are now in control. Roll is still being provided by the RCS thrusters. If the vehicle is pitching up and down, adjust the descent mode until it is stable.
 10. Once **below 60km** you can **increase AoA to 10°** or higher for more crossrange. Adjust pitch and yaw accordingly.
 11. **Keep this attitude** until you are **below Mach 1**, after which you can **flip around**. Ensure you **disabled descent mode** and **undelpoyed the flaps**, you may need to transfer all remaining fuel to the body if it's not flipping all the way around.
 12. Land with style.
