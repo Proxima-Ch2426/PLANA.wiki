@@ -39,7 +39,7 @@
 6. After deploying your payload, **leave about 700 m/s** for deorbit and landing. Aim for a **periapsis of 0km**.
 7. To prepare for entry, **disable the RCS thruster you placed at the bottom**, and **disable the pitch and yaw RCS thrusters for the body**. Set the **flaps' authority limiter to 45°** and **deploy angle between 20-45°**. Ensure you are pointed **prograde**.
 8. Upon entry, if using MechJeb, use SVEL+ and **set pitch to 5°**. **Turn on descent mode and set it to around 15-20%.** [Heres how it should look like](https://imgur.com/a/Bw8vyuD)
-9. When **below 75-70km**, **disable the pitch and yaw RCS thrusters on the nose**, the flaps are now in control. Roll is still being provided by the RCS thrusters.
+9. When **below 70km**, **disable the pitch and yaw RCS thrusters on the nose**, the flaps are now in control. Roll is still being provided by the RCS thrusters. If the vehicle is pitching up and down, adjust the descent mode until it is stable.
 10. Once **below 60km** you can **increase AoA to 10°** or higher for more crossrange. Adjust pitch and yaw accordingly.
 11. **Keep this attitude** until you are **below Mach 1**, after which you can **flip around**. Ensure you **disabled descent mode** and **undelpoyed the flaps**, you may need to transfer all remaining fuel to the body if it's not flipping all the way around.
 12. Land with style.
