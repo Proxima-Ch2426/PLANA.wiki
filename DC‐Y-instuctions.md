@@ -21,7 +21,7 @@
 ## Flight profile
 ### Stock
 1. Ignite the engines and liftoff as per usual.
-2. If using the **bimodal engines**, switch to **vacuum mode** when you are **halfway to space**.
+2. If using the **bimodal engines**, switch to **vacuum mode** when your apoapsis is **60km**.
 3. **Switch off** the **sea-level engines** around **a minute after switching** modes.
 4. You should now be in orbit.
 5. Once payload is deployed, you should have **around 600-800 m/s left**, this will be enough to de-orbit and land. If you have too much, dump until the required amount if not it may be unstable while reentering. If you have too little, pray.
