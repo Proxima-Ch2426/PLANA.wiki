@@ -24,7 +24,7 @@
 2. If using the **bimodal engines**, switch to **vacuum mode** when your apoapsis is **60-70km**.
 3. You can **switch off** the **sea-level engines** either immediately, a little later, or leave them on until orbit.
 4. You should now be in orbit.
-5. Once payload is deployed, you should have **around 500-800 m/s left**, this will be enough to de-orbit and land. If you have too much, dump until the required amount if not it may be unstable while reentering. If you have too little, pray.
+5. Once payload is deployed, you should have **around 550-800 m/s left**, this will be enough to de-orbit and land. If you have too much, dump until the required amount if not it may be unstable while reentering. If you have too little, pray.
 6. Before entry, **deploy the flaps** and turn the **authority limiter to 45°**.
 7. Point **prograde**, if using MechJeb, use SVEL+ and **set pitch to 5°**.
 8. **Keep this attitude** until you are **below 300m/s** after which you can **flip** around, preferably **set the flaps' authority back to 0** for a more stable descent.
