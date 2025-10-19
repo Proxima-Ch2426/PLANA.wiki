@@ -41,7 +41,7 @@
 6. To prepare for entry, **disable the RCS thrusters you placed at the bottom**, and **disable the pitch and yaw RCS thrusters for the body**. Set the **flaps' authority limiter to 45°** and **deploy angle between 20-45°**. Ensure you are pointed **prograde**.
 7. Upon entry, if using MechJeb, use SVEL+ and **set pitch to 5°**. **Turn on descent mode and set it to around 15-20%.** [Heres how a properly configured DCY looks like for reentry](https://imgur.com/a/Bw8vyuD)
 8. When **below 70-65km**, **disable the pitch and yaw RCS thrusters on the nose**, the flaps are now in control. Roll is still being provided by the RCS thrusters. If the vehicle is pitching up and down, adjust the descent mode until it is stable.
-9. Once **below 60km** you can **increase AoA to maximum of 13°** for more crossrange. Adjust pitch and yaw accordingly.
+9. Once **below 60km** you can **increase AoA to maximum of 13° (though 10° is safer)** for more crossrange. Adjust pitch and yaw accordingly.
 10. **Keep this attitude** until you are **below Mach 1**, after which you can **flip around**. Ensure you **disabled descent mode**, **undelpoyed the flaps**, and **set the authority limiter back to 0**, you may need to transfer all remaining fuel to the body if it's not flipping all the way around.
 11. Land with style.
 
