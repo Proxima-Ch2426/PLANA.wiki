@@ -14,4 +14,6 @@
 > - Stock configs *(Not started)*
 > - RO configs *(Not started)*
 
-# 1.2.2
+# 1.2.2 - Mcdonnell Douglas X33
+# 1.2.3 - Arc Inversion
+# 1.2.4 -
