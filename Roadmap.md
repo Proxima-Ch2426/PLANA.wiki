@@ -1,7 +1,7 @@
-# 1.2.0 *(Completed)*
+# 1.2.0 - DCY overhaul *(Completed)*
 > **DCY** *(Completed)*
 
-# 1.2.1 *(WIP)*
+# 1.2.1 - Hope-X & crewed DCY *(WIP)*
 > **Hope-X**
 > - Modelling *(Done)*
 > - Importing to KSP *(WIP)*
