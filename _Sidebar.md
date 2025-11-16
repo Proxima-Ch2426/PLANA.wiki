@@ -4,4 +4,4 @@
 
 ### Vehicles
 - [DC-Y](https://github.com/Proxima-Ch2426/ProximaLaunchers/wiki/DC%E2%80%90Y-instuctions)
-- [Hope-X](https://github.com/Proxima-Ch2426/ProximaLaunchers/wiki/Hope%E2%80%90X)
+- [Hope-X](https://github.com/Proxima-Ch2426/ProximaLaunchers/wiki/Hope%E2%80%90X-instructions)
