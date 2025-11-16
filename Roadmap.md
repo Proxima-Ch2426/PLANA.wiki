@@ -1,12 +1,12 @@
 # 1.2.0 - DCY overhaul *(Completed)*
 > **DCY** *(Completed)*
 
-# 1.2.1 - Hope-X & crewed DCY *(WIP)*
+# 1.2.1 - Hope-X & crewed DCY *(Early Beta)*
 > **Hope-X**
-> - Modelling *(Final 2 parts)*
-> - Importing to KSP *(Final 2 parts)*
-> - Stock configs *(Done)*
-> - RO configs *(Not started)*
+> - Modelling *(Completed)*
+> - Importing to KSP *(Completed)*
+> - Stock configs *(Completed)* **<-- Beta testing now!**
+> - RO configs *(WIP)*
 
 > **DCY crew compartment**
 > - Modelling *(Not started)*
