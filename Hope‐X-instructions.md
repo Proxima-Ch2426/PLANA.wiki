@@ -24,3 +24,6 @@ It should be simple enough to not need a build instruction. It's optional if you
 11. *Butter* the bread.
 
 ## Hopefully you landed in one piece (:
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fd1a2ot8agkqe8w.cloudfront.net%2Fweb%2F2005%2F06%2F2893gif_2893.gif&f=1&nofb=1&ipt=ad618278fe5ab29b63d688d159d684b059ec79450efb429808d8f0e6c4c1a0b8" width="500" >
+
+_( Image courtesy of: [Flight Global](https://www.flightglobal.com/keeping-hope-alive/27108.article) )_
