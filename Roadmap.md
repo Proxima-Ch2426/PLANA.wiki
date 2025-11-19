@@ -6,7 +6,7 @@
 > - Modelling *(Completed)*
 > - Importing to KSP *(Completed)*
 > - Stock configs *(Completed)* **<-- Beta testing now!**
-> - RO configs *(80% - FAR configs WIP)*
+> - RO configs *(Completed)* **<-- Beta coming soon...**
 
 > **DCY crew compartment**
 > - Modelling *(Not started)*
