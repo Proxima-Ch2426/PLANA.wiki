@@ -3,12 +3,11 @@
 It should be simple enough to not need a build instruction. It's optional if you want to include the antenna in the payload bay, some renders show it others don't. Also preferably place the crew tube in front of the cargo container, not the other way around. Lastly the rudders can be placed either at the wing tips or on the SM (in pairs or single).
 
 ## Descent profile
-***Just like the Space Shuttle, HopeX is a very tough vehicle to master, take your time in learning it's flight characteristics! Highly recommended to use MechJeb and Atmosphere Autopilot for RO/RSS players!***
+***Just like the Space Shuttle, HopeX is a somewhat tough vehicle to master, take your time in learning it's flight characteristics! Highly recommended to use MechJeb and Atmosphere Autopilot for RO/RSS players!***
 
 ### Stock
-1. Once payload has been deployed, prepare the vehicle for descent. Check that there is **no fuel in the SM** and **at most 200 units of monoprop in the nose** to ensure proper balance.
-2. Once in the **atmosphere**, **deploy the brakes** on the rudders for yaw stability. It should open to 30°, but you can change it if needed.
-3. Do some S-turns if necessary and land like the space shuttle, it has a **stall speed of around 70-80 m/s**.
+1. Once payload has been deployed, prepare the vehicle for descent. Check that your tanks are **no more than 1/5th filled** OR (if possible) **half the SM tank is full and the nose is empty** to ensure proper balance.
+2. This is relatively easy to fly in stock thanks to the reaction wheels, just don't do any aggressive maneuvers and you can land, and **don't fall below 80m/s!**
 
 ### RO/RSS
 1. Ensure you leave between a **quarter to half a tank of fuel after performing your de-orbit burn** to ensure proper balance between all stages of re-entry.
