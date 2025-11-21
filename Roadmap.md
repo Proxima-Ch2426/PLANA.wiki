@@ -1,7 +1,7 @@
 # 1.2.0 - DCY overhaul *(Completed)*
 > **DCY** *(Completed)*
 
-# 1.2.1 - Hope-X & crewed DCY *(Early Beta)*
+# 1.2.1 - Hope-X & crewed DCY *(Beta)*
 > **Hope-X** **<-- Beta testing now!**
 > - Crew tube and cargo container remodel *(Soon)*
 > - Crew cabin *(Maybe)*
