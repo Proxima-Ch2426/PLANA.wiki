@@ -11,15 +11,15 @@ It should be simple enough to not need a build instruction. It's optional if you
 
 ### RO/RSS
 1. Ensure you leave between a **quarter to half a tank of fuel after performing your de-orbit burn** *(no fuel transfer required)* to ensure proper balance between all stages of re-entry.
-2. Upon entry interface, if using MechJeb, set **SVEL+ to a pitch of 15°-20°**. Maintain this attitude **until Mach 10**.
+2. Upon entry interface, if using MechJeb, set **SVEL+ to a pitch of 15°**. Maintain this attitude **until Mach 10**.
 3. You will under go several phugoids (up and down motion), during your **first two phugoids**, leave the controls to MechJeb.
 4. After your **second phugoid (on the downward path)**, once **below 70km**, enable **Atmosphere Autopilot and turn on AoA-hold controller**, it should automatically set it to your current pitch angle, don't forget to **disable MechJeb**.
 5. Once **below Mach 17-20**, **roll reversals** can begin.
-6. Once **below Mach 10**, slowly **decrease pitch to 5°**.
+6. **Between Mach 10 to 5**, slowly **decrease pitch to between 5-10°**.
 7. Once **below 40km**, all **RCS can be disabled**, assuming you are in the correct attitude and speed, control handover should be smooth.
 8. At around the same time, you can **disable AoA-hold controller** and begin performing the final manual descent **using Standard Fly-By Wire**.
-9. Keep your **descent angle between 15-30°** below the horizon.
-10. Begin the **flare and gear deployment between 500-700m AGL**, ensure that your speed **does not fall below 100m/s**. (Stall speed is around 60m/s but control becomes extremely sluggish)
+9. When you are about to drop below Mach 1, increase your **descent angle to between 15-30°** below the horizon. You should be between 15-25km at this time.
+10. Begin the **flare and gear deployment between 500-700m AGL**, ensure that your speed **does not fall below 100m/s**. (Stall speed is around 60m/s but control becomes extremely sluggish below 100m/s)
 11. *Butter* the bread.
 
 ## Hopefully you landed in one piece (:
