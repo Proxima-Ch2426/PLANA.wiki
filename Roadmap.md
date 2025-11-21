@@ -2,11 +2,9 @@
 > **DCY** *(Completed)*
 
 # 1.2.1 - Hope-X & crewed DCY *(Early Beta)*
-> **Hope-X**
-> - Modelling *(Completed)*
-> - Importing to KSP *(Completed)*
-> - Stock configs *(Completed)* **<-- Beta testing now!**
-> - RO configs *(Completed)* **<-- Beta coming soon...**
+> **Hope-X** **<-- Beta testing now!**
+> - Crew tube and cargo container remodel *(Soon)*
+> - Crew cabin *(Maybe)*
 
 > **DCY crew compartment**
 > - Modelling *(Not started)*
