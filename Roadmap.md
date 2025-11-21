@@ -2,7 +2,7 @@
 > **DCY** *(Completed)*
 
 # 1.2.1 - Hope-X & crewed DCY *(Beta)*
-> **Hope-X** **<-- Beta testing now!**
+> **Hope-X** ***<-- Beta testing now!***
 > - Crew tube and cargo container remodel *(Soon)*
 > - Crew cabin *(Maybe)*
 
