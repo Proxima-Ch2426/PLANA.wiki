@@ -1,2 +1,2 @@
-# Welcome to the Proxima Launchers Wiki! (: 
-Proxima Launchers is a mod for Kerbal Space Program that adds various launch vehicles from history, the present, and the future. This mod is still very very very early in its development so there aren't many rockets at the moment.
+# This is the PLANA wiki! (: 
+PLANA is a mod for Kerbal Space Program that adds various launch vehicles from concepts, history, the present, and the future. This mod is still very very very early in its development so there aren't many rockets at the moment.
