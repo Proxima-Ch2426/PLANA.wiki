@@ -1,6 +1,6 @@
 # Hope-X build and flight instructions
 ## Assembling
-It should be simple enough to not need a build instruction. It's optional if you want to include the antenna in the payload bay, some renders show it others don't. Also preferably place the crew tube in front of the cargo container, not the other way around. Lastly the rudders can be placed either at the wing tips or on the SM (in pairs or single).
+Assembling is extremely simple, however it is recommended to **place the crew tube and cargo container last** as you may make it harder to attach the service module to the cargo bay because of the ever-so-slightly offseted nodes!
 
 ## Descent profile
 ***Just like the Space Shuttle, HopeX is a somewhat tough vehicle to master, take your time in learning it's flight characteristics! Highly recommended to use MechJeb and Atmosphere Autopilot for RO/RSS players!***
