@@ -6,7 +6,7 @@
 > - Crew cabin *(Least priority)*
 
 > **DCY crew compartment**
-> - Modelling *(Soon)*
+> - Modelling & texturing *(30% done)*
 > - Importing to KSP *(Not started)*
 > - Stock configs *(Not started)*
 > - RO configs *(Not started)*
