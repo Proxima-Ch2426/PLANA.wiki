@@ -3,6 +3,7 @@
 
 # 1.2.1 - Hope-X & crewed DCY *(Beta)*
 > **Hope-X** ***<-- Beta testing now!***
+> - **Current public beta does not include the updated cargo container and crew tube, will be release next beta**
 > - Crew cabin *(Least priority)*
 
 > **DCY crew compartment**
