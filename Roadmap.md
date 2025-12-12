@@ -1,28 +1,34 @@
 # 1.2.0 - DCY overhaul *(Completed)*
-> **DCY** *(Completed)*
+> **Changelog**
+> - Revamped DCY model and textures
+> - Added compatibility with Deferred, FAR, CRP
+> - Add for configs for stock game
+> - Removed DCX *(test model only)*
+> - Added more realistic engine performance for RO players
 
 # 1.2.1 - Hope-X & crewed DCY *(Beta 2)*
-> **Hope-X** ***<-- Public beta available***
-> - **Current public beta does not include the updated cargo container and crew tube, will be released next beta**
-> - Crew cabin *(Least priority)*
+> **Hope-X** ***<-- Public beta available, NOT including updated cargo container and crew tube***
+> - Add crew cabin *(Least priority)*
+> - *Reduced HopeX adapter weight to 0.25t for stock players*
 
 > **DCY crew compartment**
-> - Modelling & texturing ***(30% done)***
-> - Importing to KSP *(Not started)*
+> - Modelling & texturing ***(Done)***
+> - Importing to KSP *(Soon)*
 > - Stock configs *(Not started)*
 > - RO configs *(Not started)*
 
-> **Summary**
-> - Add DCY aerospike variant without pipes
-> - Fix too bright engine glow for DCY aerospike
-> - Update DCY avionics texture to be more visible
-> - Finish DCY crew compartment
-> - ~~Reduce HopeX adapter weight to 0.25t for stock players~~
-> - ~~Fix cost balance for DCY engines~~
-> - ~~Shorten all RO patches to `:AFTER[zzzRealismOverhaul]`~~
-> - ~~Update SAS level to 3 for stock players~~
-> - ~~Move DCY SL and VAC engine one node earlier for stock tech tree~~
-> - ~~Finish HOPE-X~~
+> **Changelog**
+> - **Fix too bright engine glow for DCY aerospike [TO-DO]**
+> - **Finish DCY crew compartment [TO-DO]**
+> - **Update DCY nose texture to 2048x2048px [TO-DO]**
+> - Updated DCY avionics texture to be more visible
+> - Added DCY aerospike variant without pipes
+> - Fixed cost balance for DCY engines
+> - Shortened all RO patches to `:AFTER[zzzRealismOverhaul]`
+> - Updated SAS level to 3
+> - Moved DCY SL and VAC engine one node earlier for stock tech tree
+> - Added Hope-X
+> - Shabby + Resurfaced compatibility
 
 
 # 1.2.2 - McDonnell Douglas X33
