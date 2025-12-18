@@ -28,6 +28,7 @@
 > - Added Hope-X
 > - Shabby + Resurfaced compatibility
 > - Added Kerbalism compatibility only for RO/RSS
+> - Renamed stock names for `DCY` and `Hope-X` to `KC-Y` and `Dream-X` respectively
 
 
 # 1.2.2 - McDonnell Douglas X33
