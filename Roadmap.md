@@ -12,14 +12,12 @@
 > - *Reduced HopeX adapter weight to 0.25t for stock players*
 
 > **DCY crew compartment**
-> - Modelling & texturing ***(Done)***
-> - Importing to KSP *(Soon)*
-> - Stock configs *(Not started)*
-> - RO configs *(Not started)*
+> - RO configs *(WIP)*
+> - ASET IVA configs *(Not started)*
 
 > **Changelog**
 > - **Fix too bright engine glow for DCY aerospike [TO-DO]**
-> - **Finish DCY crew compartment [TO-DO]**
+> - **Finish DCY crew compartment [WIP]**
 > - **Update DCY nose texture to 2048x2048px [TO-DO]**
 > - Updated DCY avionics texture to be more visible
 > - Added DCY aerospike variant without pipes
@@ -29,6 +27,7 @@
 > - Moved DCY SL and VAC engine one node earlier for stock tech tree
 > - Added Hope-X
 > - Shabby + Resurfaced compatibility
+> - Added Kerbalism compatibility only for RO/RSS
 
 
 # 1.2.2 - McDonnell Douglas X33
