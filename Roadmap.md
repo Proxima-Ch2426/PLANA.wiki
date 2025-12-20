@@ -16,7 +16,7 @@
 
 > **Changelog**
 > - **Fix too bright engine glow for DCY aerospike [TO-DO]**
-> - **Update DCY nose texture to 2048x2048px [TO-DO]**
+> - **Update DCY nose texture to 2048x2048px [WIP]**
 > - Added DCY crew compartment
 > - Added Hope-X
 > - Added ASET compatibility
