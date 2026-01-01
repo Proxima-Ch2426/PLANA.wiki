@@ -6,10 +6,9 @@
 > - Removed DCX *(it was only a test model)*
 > - Added more realistic engine performance for RO players
 
-# 1.2.1 - Hope-X & crewed DCY *(Beta 2)*
+# 1.2.1 - Hope-X & crewed DCY *(Beta 3)*
 > **Hope-X**
 > - Add crew cabin *(Least priority)*
-> - *Reduced HopeX adapter weight to 0.25t for stock players*
 
 > **Changelog**
 > - Updated DCY nose texture to 2048x2048px
