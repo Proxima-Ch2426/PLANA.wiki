@@ -7,16 +7,12 @@
 > - Added more realistic engine performance for RO players
 
 # 1.2.1 - Hope-X & crewed DCY *(Beta 2)*
-> **Hope-X** ***<-- Public beta available, NOT including updated cargo container and crew tube***
+> **Hope-X**
 > - Add crew cabin *(Least priority)*
 > - *Reduced HopeX adapter weight to 0.25t for stock players*
 
-> **DCY crew compartment**
-> - Completed, will be released next beta
-
 > **Changelog**
-> - **Fix too bright engine glow for DCY aerospike [TO-DO]**
-> - **Update DCY nose texture to 2048x2048px [WIP]**
+> - Updated DCY nose texture to 2048x2048px
 > - Added DCY crew compartment
 > - Added Hope-X
 > - Added ASET compatibility
