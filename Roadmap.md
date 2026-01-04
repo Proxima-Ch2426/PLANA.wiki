@@ -23,9 +23,18 @@
 > - Renamed stock names for `DCY` and `Hope-X` to `KC-Y` and `Dream-X` respectively
 
 
-# 1.2.2 - McDonnell Douglas X33
+# 1.2.2 - McDonnell Douglas X33 *(In development)*
+> **MD X33**
+> - Modelling *(Started)*
+> - Texturing
+> - Importing and configuring
+> - RO configs
+
 > **Hope-X**
 > - Add crew cabin *(Least priority)*
+
+> **DC-Y**
+> - Add straight nosecone variant *(Looks like full scale variant of MD X33)*
 
 # 1.2.3 - Arc Inversion
 # 1.2.4 - Lockheed Starclipper
