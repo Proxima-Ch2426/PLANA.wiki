@@ -1,6 +1,6 @@
 # DC-Y build and flight instructions
 ## Assembling
-1. Place the **avionics unit** or **crew compartment** *(yet to be added)* first.
+1. Place the **avionics unit** or **crew compartment** first.
 2. Attach the **nose cone to the node at the opening** at the side.
 3. Attach the **body, flaps, and legs**. Ensure the **flaps are orientated the right direction**!
 4. If needed, attach the **forward RCS thrusters at the bottom**.
