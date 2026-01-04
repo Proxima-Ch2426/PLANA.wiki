@@ -6,10 +6,7 @@
 > - Removed DCX *(it was only a test model)*
 > - Added more realistic engine performance for RO players
 
-# 1.2.1 - Hope-X & crewed DCY *(Beta 3)*
-> **Hope-X**
-> - Add crew cabin *(Least priority)*
-
+# 1.2.1 - Hope-X & crewed DCY *(Completed)*
 > **Changelog**
 > - Updated DCY nose texture to 2048x2048px
 > - Added DCY crew compartment
@@ -27,6 +24,9 @@
 
 
 # 1.2.2 - McDonnell Douglas X33
+> **Hope-X**
+> - Add crew cabin *(Least priority)*
+
 # 1.2.3 - Arc Inversion
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
