@@ -40,5 +40,8 @@
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - Terran R (Old design)
-# 1.2.7 - Dawn Mk-III
-# 1.2.8 -
+# 1.2.7 - OKB-52 LKS
+# 1.2.8 - Innospace Hanbit Nano
+# 1.2.9 - MACHETE
+# 1.3.0 - HTV-X
+# 1.3.1 - 
