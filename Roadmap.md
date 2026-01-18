@@ -25,8 +25,8 @@
 
 # 1.2.2 - McDonnell Douglas X33 *(In development)*
 > **MD X33**
-> - Modelling *(Started)*
-> - Texturing
+> - Modelling *(Done)*
+> - Texturing *(Started)*
 > - Importing and configuring
 > - RO configs
 
