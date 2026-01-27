@@ -27,7 +27,7 @@
 > **MD X33**
 > - 🗹 Modelling
 > - 🗹 Texturing
-> - ☐ Importing and configuring
+> - 🗹 Importing and configuring
 > - ☐ RO configs
 
 > **Hope-X**
