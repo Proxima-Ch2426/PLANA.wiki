@@ -40,7 +40,7 @@
 > - Added McDonnell Douglas X-33
 > - Changed file structure to match those seen in other mods **(MIGHT BREAK CRAFT FILES FROM PREVIOUS UPDATES)**
 
-# 1.2.3 - Arc Inversion
+# 1.2.3 - XS-1 Phantom Express
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - Terran R (Old design)
