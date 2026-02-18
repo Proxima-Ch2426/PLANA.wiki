@@ -23,22 +23,27 @@
 > - Renamed stock names for `DCY` and `Hope-X` to `KC-Y` and `Dream-X` respectively
 
 
-# 1.2.2 - McDonnell Douglas X33 *(In development)*
+# 1.2.2 - McDonnell Douglas X33 *(Beta 1)*
 > **MD X33**
 > - 🗹 Modelling
 > - 🗹 Texturing
 > - 🗹 Importing and configuring
 > - ☐ RO configs
 
-> **Hope-X**
-> - Add crew cabin *(Least priority)*
-
-> **DC-Y**
-> - Add straight nosecone variant *(Looks like full scale variant of MD X33)*
+> **MD RLV**
+>
+> _Will reuse DCY's lower fuselage with a texture switch_
+> - 🗹 Modelling
+> - ☐ Texturing
+> - ☐ Importing and configuring
+> - ☐ RO configs
 
 > **Changelog**
 > - Added McDonnell Douglas X-33
+> - Added McDonnell Douglas RLV
 > - Changed file structure to match those seen in other mods **(MIGHT BREAK CRAFT FILES FROM PREVIOUS UPDATES)**
+> - Fixed FAR code errors with HopeX
+> - 
 
 # 1.2.3 - XS-1 Phantom Express
 # 1.2.4 - Lockheed Starclipper
