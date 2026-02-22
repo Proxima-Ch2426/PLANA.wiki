@@ -5,15 +5,6 @@
 3. Attach the **body, flaps, and legs**. Ensure the **flaps are orientated the right direction**!
 4. If needed, attach the **forward RCS thrusters at the bottom**.
 
-## Payload capabilites (reusable)
-### Stock scale:
-- ~5t if using the non aerospike engines
-- ~10t if using the aerospike engine.
-
-### Real scale:
-- 8t if using the non aerospike engines
-- 10t if using the aerospike engine.
-
 ## Pre-launch checks
 1. Ensure the **authority limiter** for the **flaps are set to 0**.
 2. Ensure **deploy angle** is set **between 20-45°**, you can adjust this later for rate of deceleration.
@@ -32,7 +23,7 @@
 8. **Keep this attitude** until you are **below 300m/s** after which you can **flip** around, preferably **set the flaps' authority back to 0** for a more stable descent.
 9. Land.
 
-### RO/RSS
+### RO/RSS [[Video instructions](https://youtu.be/gvnKIuBAdcc?si=nyYDKfzZTRZ9Pjs9)]
 1. If using MechJeb, set the **initial periapsis and apoapsis to 150km** and a **pitch rate of 0.4°/s**. You may limit acceleration if needed. ***ALTERNATIVELY, use Smart ASS and manually fly to orbit if using the bimodal engines.***
 2. Lift of as per usual.
 3. If using bimodal engines, switch to **vacuum mode at 50km**, you have to **press the extend nozzle button manually**. ***WARNING: MECHJEB DOES NOT WORK WITH THE BIMODAL ENGINE CONFIGS, you may be required to fly manually at this point.***
