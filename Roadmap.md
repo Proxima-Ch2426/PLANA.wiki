@@ -41,7 +41,7 @@
 > - Added McDonnell Douglas RLV
 > - Changed file structure to match those seen in other mods **(MIGHT BREAK CRAFT FILES FROM PREVIOUS UPDATES)**
 > - Fixed FAR code errors with HopeX
-> - 
+> - Fixed CRP value errors with DCY
 
 # 1.2.2.1 - Mod refactoring & maintenance
 > **To do**
