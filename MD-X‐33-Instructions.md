@@ -1,1 +1,1 @@
-# MD X-33 Build and flight instructions
+# MD X-33 build and flight instructions
