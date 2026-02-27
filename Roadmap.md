@@ -33,6 +33,7 @@
 > **Changelog**
 > - Added McDonnell Douglas X-33
 > - Added McDonnell Douglas RLV
+> - Added heat tile flag texture *(best used with conformal decals)*
 > - Changed file structure to match those seen in other mods **(MIGHT BREAK CRAFT FILES FROM PREVIOUS UPDATES)**
 > - Fixed FAR code errors with HopeX
 > - Fixed CRP value errors with DCY
