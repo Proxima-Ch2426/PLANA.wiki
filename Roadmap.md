@@ -34,7 +34,7 @@
 > - 🗹 Modelling
 > - 🗹 Texturing
 > - 🗹 Importing and configuring
-> - ☐ RO configs
+> - 🗹 RO configs
 
 > **Changelog**
 > - Added McDonnell Douglas X-33
