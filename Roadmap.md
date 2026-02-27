@@ -41,8 +41,9 @@
 # 1.2.2.1 - Mod refactoring & maintenance
 > **To do**
 > - Add adapter for DCY
-> - Remake HopeX adapter
+> - Update HopeX adapter
 > - Update DCY main body model (and textures?)
+> - Update engine models to include internal piping
 > - Add better descriptions and part names(?)
 > - Tidy up code and file structure
 
