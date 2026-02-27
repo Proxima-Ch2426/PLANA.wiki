@@ -25,16 +25,10 @@
 
 # 1.2.2 - McDonnell Douglas X33 & RLV *(Beta 1)*
 > **MD X33**
-> - 🗹 Modelling
-> - 🗹 Texturing
-> - 🗹 Importing and configuring
-> - ☐ RO configs
+> - 🗹 Completed *(beta testing)*
 
 > **MD RLV**
-> - 🗹 Modelling
-> - 🗹 Texturing
-> - 🗹 Importing and configuring
-> - 🗹 RO configs
+> - 🗹 Completed *(beta testing)*
 
 > **Changelog**
 > - Added McDonnell Douglas X-33
@@ -46,6 +40,7 @@
 # 1.2.2.1 - Mod refactoring & maintenance
 > **To do**
 > - Add adapter for DCY
+> - Remake HopeX adapter
 > - Update DCY main body model (and textures?)
 > - Add better descriptions and part names(?)
 > - Tidy up code and file structure
