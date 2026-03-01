@@ -23,12 +23,12 @@
 > - Renamed stock names for `DCY` and `Hope-X` to `KC-Y` and `Dream-X` respectively
 
 
-# 1.2.2 - McDonnell Douglas X33 & RLV *(Beta 1)*
-> **MD X33**
-> - 🗹 Completed *(beta testing)*
+# 1.2.2 - McDonnell Douglas X33 & RLV *(Beta 2)*
+> **MD X33** *(beta testing)*
+> - ☐ Flap modifications
+> - ☐ Addition flap nodes for X-33
 
-> **MD RLV**
-> - 🗹 Completed *(beta testing)*
+> **MD RLV** *(beta testing)*
 
 > **Changelog**
 > - Added McDonnell Douglas X-33
