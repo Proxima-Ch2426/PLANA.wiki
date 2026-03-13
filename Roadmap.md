@@ -23,13 +23,7 @@
 > - Renamed stock names for `DCY` and `Hope-X` to `KC-Y` and `Dream-X` respectively
 
 
-# 1.2.2 - McDonnell Douglas X33 & RLV *(Beta 2)*
-> **MD X33** *(beta testing)*
-> - ☐ Flap modifications
-> - ☐ Addition flap nodes for X-33
-
-> **MD RLV** *(beta testing)*
-
+# 1.2.2 - McDonnell Douglas X33 & RLV *(Completed)*
 > **Changelog**
 > - Added McDonnell Douglas X-33
 > - Added McDonnell Douglas RLV
@@ -42,10 +36,11 @@
 > **To do**
 > - Add adapter for DCY
 > - Update HopeX adapter
-> - Update DCY main body model (and textures?)
+> - Update DCY main body model
 > - Update engine models to include internal piping
 > - Add better descriptions and part names(?)
 > - Tidy up code and file structure
+> - Add TestFlight configs for RO
 
 # 1.2.3 - XS-1 Phantom Express
 # 1.2.4 - Lockheed Starclipper
