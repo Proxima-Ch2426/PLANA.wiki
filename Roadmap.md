@@ -32,12 +32,17 @@
 > - Fixed FAR code errors with HopeX
 > - Fixed CRP value errors with DCY
 
-# 1.2.2.1 - Mod refactoring & maintenance
-> **To do**
-> - Add adapter for DCY
-> - Update HopeX adapter
-> - Update DCY main body model
-> - Update engine models to include internal piping
+# 1.2.2.1 - Mod refactoring & maintenance *(WIP)*
+> **DCY/MD RLV**
+> - [▓▓░░░░░░░░] Update main tank model and textures
+> - [░░░░░░░░░░] Update engine models
+> - [░░░░░░░░░░] Add adapter
+
+> **Hope-X**
+> - [░░░░░░░░░░] Update engine model
+> - [░░░░░░░░░░] Update adapter
+
+> **Others**
 > - Add better descriptions and part names(?)
 > - Tidy up code and file structure
 > - Add TestFlight configs for RO
