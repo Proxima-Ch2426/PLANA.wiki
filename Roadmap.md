@@ -47,7 +47,7 @@
 > - Tidy up code and file structure
 > - Add TestFlight configs for RO
 
-# 1.2.3 - XS-1 Phantom Express
+# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 & RLV
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - Terran R (Old design)
