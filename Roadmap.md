@@ -47,8 +47,14 @@
 > - Add better descriptions and part names(?)
 > - Tidy up code and file structure
 > - Add TestFlight configs for RO
+> - Try to make FAR work with DCY/RLV flaps
 
-# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 & RLV
+> **Personal Notes (Might not reflect in current betas/releases yet)**
+> - Updated DCY's main tank to have proper model & texture switch for MD RLV
+> - Updated DCY/RLV flaps, now includes half sized flap
+> - Fixed DCY avionics being rotated 180°
+
+# 1.2.3 - XS-1 Phantom E Main Tankxpress / Rockwell X-33 & RLV
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - Terran R (Old design)
