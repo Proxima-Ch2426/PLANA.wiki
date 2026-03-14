@@ -36,7 +36,8 @@
 > **DCY/MD RLV**
 > - [▓▓▓▓▓▓▓▓▓░] Update main tank model and textures
 > - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
-> - [▓░░░░░░░░░] Update engine models
+> - [▓░░░░░░░░░] Update leg (and fwd thruster?) textures
+> - [░░░░░░░░░░] Update engine models
 > - [░░░░░░░░░░] Add adapter
 
 > **Hope-X**
