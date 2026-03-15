@@ -34,10 +34,10 @@
 
 # 1.2.2.1 - Mod refactoring & maintenance *(WIP)*
 > **DCY/MD RLV**
-> - [▓▓▓▓▓▓▓▓▓░] Update main tank model and textures
+> - [▓▓▓▓▓▓▓▓▓▓] Update main tank model and textures
 > - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
-> - [▓░░░░░░░░░] Update leg (and fwd thruster?) textures
-> - [░░░░░░░░░░] Update engine models
+> - [▓▓▓▓▓▓▓▓▓▓] Update leg and fwd thruster model and textures
+> - [▓░░░░░░░░░] Update engine models
 > - [░░░░░░░░░░] Add adapter
 
 > **Hope-X**
