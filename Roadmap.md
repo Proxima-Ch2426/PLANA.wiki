@@ -37,7 +37,7 @@
 > - [▓▓▓▓▓▓▓▓▓▓] Update main tank model and textures
 > - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
 > - [▓▓▓▓▓▓▓▓▓▓] Update leg and fwd thruster model and textures
-> - [▓░░░░░░░░░] Update engine models
+> - [▓▓▓░░░░░░░] Update engine models
 > - [░░░░░░░░░░] Add adapter
 
 > **Hope-X**
