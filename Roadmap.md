@@ -38,7 +38,7 @@
 > - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
 > - [▓▓▓▓▓▓▓▓▓▓] Update leg and fwd thruster model and textures
 > - [▓▓▓▓▓▓▓▓▓▓] Update engine models and configs
-> - [▓░░░░░░░░░] Add adapter
+> - [▓▓▓░░░░░░░] Add adapter
 
 > **Hope-X**
 > - [░░░░░░░░░░] Update engine model
@@ -47,12 +47,12 @@
 > **Personal Notes (Might not reflect in current betas/releases yet)**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
 > - Updated DCY/RLV flaps, now includes half sized flap
-> - Update DCY engine models
-> - Seperated part configs for stock game and Realism Overhaul
+> - Updated DCY engine models
+> - Separated engine parts & configs from stock and RO *(naming system is now `PROXI-[engine]` for stock and `ROE-[engine]-PROXIlaunchers` for RO)*
 > - Fixed DCY bimodal engine switching issues in Realism Overhaul
 > - Fixed DCY avionics being rotated 180°
 > - Added FAR configs for DCY/RLV flaps
-> - Added Testflight configs for RO
+> - Added Testflight configs for DCY's engines for RO
 
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 & RLV
 # 1.2.4 - Lockheed Starclipper
