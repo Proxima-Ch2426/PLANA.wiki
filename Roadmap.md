@@ -38,7 +38,7 @@
 > - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
 > - [▓▓▓▓▓▓▓▓▓▓] Update leg and fwd thruster model and textures
 > - [▓▓▓▓▓▓▓▓▓▓] Update engine models and configs
-> - [▓▓▓░░░░░░░] Add adapter
+> - [▓▓▓▓▓▓▓▓▓▓] Add adapter
 
 > **Hope-X**
 > - [░░░░░░░░░░] Update engine model
@@ -53,6 +53,7 @@
 > - Fixed DCY avionics being rotated 180°
 > - Added FAR configs for DCY/RLV flaps
 > - Added Testflight configs for DCY's engines for RO
+> - ***TO ADD CCK SUPPORT***
 
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 & RLV
 # 1.2.4 - Lockheed Starclipper
