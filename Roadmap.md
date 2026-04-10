@@ -51,6 +51,7 @@
 > - Separated engine parts & configs from stock and RO *(naming system is now `PROXI-[engine]` for stock and `ROE-[engine]-PROXIlaunchers` for RO)*
 > - Fixed DCY bimodal engine switching issues in Realism Overhaul
 > - Fixed DCY avionics being rotated 180°
+> - Added adapter for DCY
 > - Added FAR configs for DCY/RLV flaps
 > - Added Testflight configs for DCY's engines for RO
 > - Added Community Category Kit support
