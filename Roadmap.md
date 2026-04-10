@@ -32,7 +32,7 @@
 > - Fixed FAR code errors with HopeX
 > - Fixed CRP value errors with DCY
 
-# 1.2.2.1 - Mod refactoring & maintenance *(WIP)*
+# 1.2.2.1 - Mod refactoring & maintenance *(Beta 1)*
 > **DCY/MD RLV**
 > - [▓▓▓▓▓▓▓▓▓▓] Update main tank model and textures
 > - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
@@ -44,7 +44,7 @@
 > - [░░░░░░░░░░] Update engine model
 > - [░░░░░░░░░░] Update adapter
 
-> **Personal Notes (Might not reflect in current betas/releases yet)**
+> **Changelog**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
 > - Updated DCY/RLV flaps, now includes half sized flap
 > - Updated DCY engine models
@@ -53,7 +53,7 @@
 > - Fixed DCY avionics being rotated 180°
 > - Added FAR configs for DCY/RLV flaps
 > - Added Testflight configs for DCY's engines for RO
-> - ***TO ADD CCK SUPPORT***
+> - Added Community Category Kit support
 
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 & RLV
 # 1.2.4 - Lockheed Starclipper
