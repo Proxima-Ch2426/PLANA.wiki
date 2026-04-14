@@ -33,16 +33,13 @@
 > - Fixed CRP value errors with DCY
 
 # 1.2.2.1 - Mod refactoring & maintenance *(Beta 1)*
-> **DCY/MD RLV**
-> - [▓▓▓▓▓▓▓▓▓▓] Update main tank model and textures
-> - [▓▓▓▓▓▓▓▓▓▓] Add half-sized flap + update textures
-> - [▓▓▓▓▓▓▓▓▓▓] Update leg and fwd thruster model and textures
-> - [▓▓▓▓▓▓▓▓▓▓] Update engine models and configs
-> - [▓▓▓▓▓▓▓▓▓▓] Add adapter
 
 > **Hope-X**
-> - [░░░░░░░░░░] Update engine model
+> - [██░░░░░░░░] Update engine model
 > - [░░░░░░░░░░] Update adapter
+
+> **MD RLV**
+> - [░░░░░░░░░░] Update nose cone texture
 
 > **Changelog**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
