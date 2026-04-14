@@ -38,9 +38,6 @@
 > - [██░░░░░░░░] Update engine model
 > - [░░░░░░░░░░] Update adapter
 
-> **MD RLV**
-> - [░░░░░░░░░░] Update nose cone texture
-
 > **Changelog**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
 > - Updated DCY/RLV flaps, now includes half sized flap
