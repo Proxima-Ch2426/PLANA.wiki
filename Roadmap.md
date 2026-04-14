@@ -35,8 +35,8 @@
 # 1.2.2.1 - Mod refactoring & maintenance *(Beta 1)*
 
 > **Hope-X**
-> - [██░░░░░░░░] Update engine model
-> - [░░░░░░░░░░] Update adapter
+> - [█████████░] Update engine model
+> - [█░░░░░░░░░] Update adapter
 
 > **Changelog**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
