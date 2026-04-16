@@ -32,16 +32,13 @@
 > - Fixed FAR code errors with HopeX
 > - Fixed CRP value errors with DCY
 
-# 1.2.2.1 - Mod refactoring & maintenance *(Beta 1)*
-
-> **Hope-X**
-> - [█████████░] Update engine model
-> - [█░░░░░░░░░] Update adapter
-
+# 1.2.2.1 - Mod refactoring & maintenance *(Beta 2 coming soon)*
 > **Changelog**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
 > - Updated DCY/RLV flaps, now includes half sized flap
 > - Updated DCY engine models
+> - Updated Hope-X engine model
+> - Updated Hope-X adapter model
 > - Separated engine parts & configs from stock and RO *(naming system is now `PROXI-[engine]` for stock and `ROE-[engine]-PROXIlaunchers` for RO)*
 > - Fixed DCY bimodal engine switching issues in Realism Overhaul
 > - Fixed DCY avionics being rotated 180°
