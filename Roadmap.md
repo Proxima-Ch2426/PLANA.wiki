@@ -32,7 +32,7 @@
 > - Fixed FAR code errors with HopeX
 > - Fixed CRP value errors with DCY
 
-# 1.2.2.1 - Mod refactoring & maintenance *(Beta 2 coming soon)*
+# 1.2.2.1 - Mod refactoring & maintenance *(Beta 2)*
 > **Changelog**
 > - Updated DCY's main tank to have proper model & texture switch for MD RLV
 > - Updated DCY/RLV flaps, now includes half sized flap
