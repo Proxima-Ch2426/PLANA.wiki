@@ -47,7 +47,11 @@
 > - Added Testflight configs for DCY's engines for RO
 > - Added Community Category Kit support
 
-# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 & RLV
+# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Soon)*
+> **To-do**
+> - [░░░░░░░░░░] Modelling
+> - [░░░░░░░░░░] Texturing
+> - [░░░░░░░░░░] Configuring
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
