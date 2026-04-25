@@ -52,6 +52,8 @@
 > - [███░░░░░░░] Modelling
 > - [░░░░░░░░░░] Texturing
 > - [░░░░░░░░░░] Configuring
+
+# 1.2.3.1 - Constellation Program Aeroshell
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
