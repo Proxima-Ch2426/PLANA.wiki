@@ -49,7 +49,7 @@
 
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Soon)*
 > **To-do**
-> - [░░░░░░░░░░] Modelling
+> - [███░░░░░░░] Modelling
 > - [░░░░░░░░░░] Texturing
 > - [░░░░░░░░░░] Configuring
 # 1.2.4 - Lockheed Starclipper
