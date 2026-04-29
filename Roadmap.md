@@ -52,8 +52,11 @@
 > - [███░░░░░░░] Modelling
 > - [░░░░░░░░░░] Texturing
 > - [░░░░░░░░░░] Configuring
+> - 🗹 Add Patch Manager configs for CRP
+> - ☐ Revamp HopeX wings
 
 # 1.2.3.1 - Constellation Program Aeroshell
+> This will likely be its own separate mod
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
