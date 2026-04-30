@@ -53,7 +53,8 @@
 > - [░░░░░░░░░░] Texturing
 > - [░░░░░░░░░░] Configuring
 > - 🗹 Add Patch Manager configs for CRP
-> - ☐ Revamp HopeX wings
+> - ☐ Revamp HopeX wings OR reduce bay width
+> - ☐ Add green HopeX adapter variant
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
