@@ -53,7 +53,7 @@
 > - [░░░░░░░░░░] Texturing
 > - [░░░░░░░░░░] Configuring
 > - 🗹 Add Patch Manager configs for CRP
-> - ☐ Revamp HopeX wings OR reduce bay width
+> - 🗹 Add smaller HopeX bay part switch (prevent wing clipping)
 > - ☐ Add green HopeX adapter variant
 
 # 1.2.3.1 - Constellation Program Aeroshell
