@@ -49,12 +49,13 @@
 
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Soon)*
 > **To-do**
-> - [███░░░░░░░] Modelling
-> - [░░░░░░░░░░] Texturing
+> - [██████████] Modelling
+> - [██░░░░░░░░] Texturing
 > - [░░░░░░░░░░] Configuring
 > - 🗹 Add Patch Manager configs for CRP
 > - 🗹 Add smaller HopeX bay part switch (prevent wing clipping)
 > - ☐ Add green HopeX adapter variant
+> - ☐ Fix MD X33 flipping issue
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
