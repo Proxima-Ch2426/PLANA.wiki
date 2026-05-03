@@ -30,7 +30,7 @@
 <img src="https://i.imgur.com/VU6HHmw.jpeg" width="700" >
 
 > DCY in stable descent
-5. Keep this setting until you are approaching Mach 1. Once below Mach 1 disable Atmosphere Autopilot and enable MechJeb and set it to SVEL- (or UP). Retract the flaps.
+5. Keep this setting until you are approaching Mach 1. Once below Mach 1 disable Atmosphere Autopilot and enable MechJeb and set it to SVEL- (or UP). Retract the flaps. **This maneuver will not be elegant in the slightest**
 6. If you are having trouble flipping, enable RCS and move all the fuel to the main tank.
 7. Land in one piece
 <img src="https://i.imgur.com/PPwPJFz.jpeg" width="700" >
