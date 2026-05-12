@@ -55,7 +55,7 @@
 > - ~~🗹 Add Patch Manager configs for CRP~~
 > - 🗹 Add smaller HopeX bay part switch (prevent wing clipping)
 > - 🗹 Add straightened HopeX wings
-> - ☐ Add green HopeX adapter variant
+> - 🗹 Add green HopeX adapter variant
 > - 🗹 Fix MD X33 flipping issue
 > - 🗹 Fix DCY flaps' missing FAR configs for RO
 
