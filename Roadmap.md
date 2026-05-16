@@ -48,16 +48,22 @@
 > - Added Community Category Kit support
 
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Soon)*
-> **To-do**
-> - [█████████░] Modelling
-> - [█████████░] Texturing
-> - [█████████░] Configuring
-> - ~~🗹 Add Patch Manager configs for CRP~~
-> - 🗹 Add smaller HopeX bay part switch (prevent wing clipping)
-> - 🗹 Add straightened HopeX wings
-> - 🗹 Add green HopeX adapter variant
-> - 🗹 Fix MD X33 flipping issue
-> - 🗹 Fix DCY flaps' missing FAR configs for RO
+> **Beta 1**
+> - Added XS1
+> - 🗹 Added smaller HopeX bay part switch (prevent wing clipping)
+> - 🗹 Added straightened HopeX wing part switch
+> - 🗹 Added green HopeX adapter variant (colours from DAXA)
+> - 🗹 Fixed MD X33 flipping issue
+> - 🗹 Fixed DCY flaps' missing FAR configs for RO
+
+> **Beta 2**
+> - [░░░░░░░░░░] RW X33 Texturing
+> - [░░░░░░░░░░] Landing gears
+> - [░░░░░░░░░░] RO configs
+> - ☐ Fix texture glitch near bay seams
+> - ☐ Add suborbital and orbital fuel switch
+> - ☐ Add CoM switch
+> - ☐ Add texture mipmaps
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
