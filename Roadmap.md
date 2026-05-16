@@ -60,10 +60,11 @@
 > - [░░░░░░░░░░] RW X33 Texturing
 > - [░░░░░░░░░░] Landing gears
 > - [░░░░░░░░░░] RO configs
-> - ☐ Fix texture glitch near bay seams
+> - 🗹 Fix texture glitch near bay seams
 > - ☐ Add suborbital and orbital fuel switch
 > - ☐ Add CoM switch
 > - ☐ Add texture mipmaps
+> - ☐ Remove ModuleLiftingSurface from MD X33 wings (i forgo)
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
