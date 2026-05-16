@@ -50,20 +50,20 @@
 # 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 1)*
 > **Beta 1**
 > - Added XS1
-> - 🗹 Added smaller HopeX bay part switch (prevent wing clipping)
-> - 🗹 Added straightened HopeX wing part switch
-> - 🗹 Added green HopeX adapter variant (colours from DAXA)
-> - 🗹 Fixed MD X33 flipping issue
-> - 🗹 Fixed DCY flaps' missing FAR configs for RO
+> - Added smaller HopeX bay part switch (prevent wing clipping)
+> - Added straightened HopeX wing part switch
+> - Added green HopeX adapter variant (colours from DAXA)
+> - Fixed MD X33 flipping issue
+> - Fixed DCY flaps' missing FAR configs for RO
 
 > **Beta 2**
 > - [░░░░░░░░░░] RW X33 Texturing
 > - [░░░░░░░░░░] Landing gears
 > - [░░░░░░░░░░] RO configs
 > - 🗹 Fix texture glitch near bay seams
-> - ☐ Add suborbital and orbital fuel switch
-> - ☐ Add CoM switch
-> - ☐ Add texture mipmaps
+> - ☐ Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
+> - ☐ Add CoM switch (move CoM to belly)
+> - ☐ Add texture mipmaps (reduce normal contrast)
 > - ☐ Remove ModuleLiftingSurface from MD X33 wings (i forgo)
 
 # 1.2.3.1 - Constellation Program Aeroshell
