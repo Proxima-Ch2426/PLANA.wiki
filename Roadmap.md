@@ -47,7 +47,7 @@
 > - Added Testflight configs for DCY's engines for RO
 > - Added Community Category Kit support
 
-# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Soon)*
+# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 1)*
 > **Beta 1**
 > - Added XS1
 > - 🗹 Added smaller HopeX bay part switch (prevent wing clipping)
