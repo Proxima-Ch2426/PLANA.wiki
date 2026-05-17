@@ -56,7 +56,7 @@
 > - Fixed MD X33 flipping issue
 > - Fixed DCY flaps' missing FAR configs for RO
 
-> **Beta 2**
+> **Beta 2 - WIP**
 > - [░░░░░░░░░░] RW X33 Texturing
 > - [░░░░░░░░░░] Landing gears
 > - [░░░░░░░░░░] RO configs
@@ -65,6 +65,7 @@
 > - ☐ Add CoM switch (move CoM to belly and rearwards)
 > - ☐ Add texture mipmaps (reduce normal contrast)
 > - ☐ Remove ModuleLiftingSurface from MD X33 wings (i forgo)
+> - ☐ Hope-X blanket-less texture switch
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
