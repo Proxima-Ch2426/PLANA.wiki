@@ -61,8 +61,8 @@
 > - [░░░░░░░░░░] Landing gears
 > - [░░░░░░░░░░] RO configs
 > - 🗹 Fix texture glitch near bay seams
-> - ☐ Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
-> - ☐ Add CoM switch (move CoM to belly and rearwards)
+> - 🗹 Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
+> - 🗹 Add CoM switch (move CoM to belly and rearwards)
 > - 🗹 Add texture mipmaps & reduce normal contrast)
 > - 🗹 Rework X33 strakes
 > - ☐ Remove ModuleLiftingSurface from MD X33 wings (i forgo)
