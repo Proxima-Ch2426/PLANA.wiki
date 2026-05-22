@@ -63,8 +63,8 @@
 > - 🗹 Fix texture glitch near bay seams
 > - ☐ Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
 > - ☐ Add CoM switch (move CoM to belly and rearwards)
-> - ☐ Add texture mipmaps (reduce normal contrast)
-> - ☐ Rework X33 strakes (no harsh edges)
+> - 🗹 Add texture mipmaps & reduce normal contrast)
+> - 🗹 Rework X33 strakes
 > - ☐ Remove ModuleLiftingSurface from MD X33 wings (i forgo)
 > - ☐ Hope-X blanket-less texture switch
 
