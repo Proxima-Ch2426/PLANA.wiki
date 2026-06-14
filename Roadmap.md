@@ -57,7 +57,7 @@
 > - Fixed DCY flaps' missing FAR configs for RO
 
 > **Beta 2 - WIP**
-> - [███░░░░░░░] RW X33 Texturing
+> - [██████░░░░] RW X33 Texturing
 > - [░░░░░░░░░░] Landing gears
 > - 🗹 Fix texture glitch near bay seams
 > - 🗹 Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
