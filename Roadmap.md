@@ -68,7 +68,7 @@
 
 > **Beta 3 - Soon**
 > - ☐ Hope-X blanket-less texture switch
-> - ☐ RO Configs
+> - ☐ RO Configs **(Considering stopping RO support)**
 > - ☐ MD-X33 adapter
 
 # 1.2.3.1 - Constellation Program Aeroshell
