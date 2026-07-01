@@ -58,7 +58,7 @@
 
 > **Beta 2 - WIP**
 > - [██████████] RW X33 Texturing
-> - [██████░░░░] Landing gears
+> - [████████░░] Landing gears
 > - 🗹 Fix texture glitch near bay seams
 > - 🗹 Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
 > - 🗹 Add CoM switch (move CoM to belly and rearwards)
