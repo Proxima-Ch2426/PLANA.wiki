@@ -64,7 +64,7 @@
 > - 🗹 Add CoM switch (move CoM to belly and rearwards)
 > - 🗹 Add texture mipmaps & reduce normal contrast)
 > - 🗹 Rework X33 strakes
-> - ☐ Remove ModuleLiftingSurface from MD X33 wings (?)
+> - 🗹 Remove ModuleLiftingSurface from MD X33 wings (?)
 
 > **Beta 3 - Soon**
 > - ☐ ~~Hope-X blanket-less texture switch~~
