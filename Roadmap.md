@@ -58,19 +58,18 @@
 
 > **Beta 2 - WIP**
 > - [██████████] RW X33 Texturing
-> - [████████░░] Landing gears
+> - [██████████] Landing gears
 > - 🗹 Fix texture glitch near bay seams
 > - 🗹 Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
 > - 🗹 Add CoM switch (move CoM to belly and rearwards)
 > - 🗹 Add texture mipmaps & reduce normal contrast)
 > - 🗹 Rework X33 strakes
 > - ☐ Remove ModuleLiftingSurface from MD X33 wings (?)
-> - ☐ Community Tech Tree support (?)
 
 > **Beta 3 - Soon**
-> - ☐ Hope-X blanket-less texture switch
-> - ☐ RO Configs **(Considering stopping RO support)**
+> - ☐ ~~Hope-X blanket-less texture switch~~
 > - ☐ MD-X33 adapter
+> - ☐ Community Tech Tree support (?)
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
