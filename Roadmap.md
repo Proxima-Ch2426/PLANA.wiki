@@ -47,7 +47,7 @@
 > - Added Testflight configs for DCY's engines for RO
 > - Added Community Category Kit support
 
-# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 1)*
+# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 2)*
 > **Beta 1**
 > - Added XS1
 > - Added smaller HopeX bay part switch (prevent wing clipping)
@@ -56,17 +56,17 @@
 > - Fixed MD X33 flipping issue
 > - Fixed DCY flaps' missing FAR configs for RO
 
-> **Beta 2 - WIP**
-> - [██████████] RW X33 Texturing
-> - [██████████] Landing gears
-> - 🗹 Fix texture glitch near bay seams
-> - 🗹 Add suborbital and orbital fuel switch (current fuel quantity is for orbital)
-> - 🗹 Add CoM switch (move CoM to belly and rearwards)
-> - 🗹 Add texture mipmaps & reduce normal contrast)
-> - 🗹 Rework X33 strakes
-> - 🗹 Remove ModuleLiftingSurface from MD X33 wings (?)
+> **Beta 2**
+> - Added RW X33 textures
+> - Added landing gears
+> - Fixed texture glitch near bay seams
+> - Added suborbital and orbital fuel switch
+> - Added CoM switch (move CoM to belly and rearwards)
+> - Added texture mipmaps & reduced normal contrast
+> - Reworked X33 strakes
+> - Removeed ModuleLiftingSurface from MD X33 wings
 
-> **Beta 3 - Soon**
+> **Beta 3 - WIP**
 > - ☐ ~~Hope-X blanket-less texture switch~~
 > - ☐ MD-X33 adapter
 > - ☐ Community Tech Tree support (?)
