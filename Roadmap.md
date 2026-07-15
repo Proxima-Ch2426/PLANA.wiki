@@ -68,8 +68,8 @@
 
 > **Beta 3 - WIP**
 > - ☐ ~~Hope-X blanket-less texture switch~~
-> - ☐ MD-X33 adapter
-> - ☐ Community Tech Tree support (?)
+> - [███▒▒▒▒▒▒▒] MD-X33 adapter - Modelling
+> - [▒▒▒▒▒▒▒▒▒▒] Community Tech Tree support
 
 # 1.2.3.1 - Constellation Program Aeroshell
 > This will likely be its own separate mod
