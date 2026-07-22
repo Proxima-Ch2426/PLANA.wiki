@@ -47,7 +47,7 @@
 > - Added Testflight configs for DCY's engines for RO
 > - Added Community Category Kit support
 
-# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 2)*
+# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 3)*
 > **Beta 1**
 > - Added XS1
 > - Added smaller HopeX bay part switch (prevent wing clipping)
@@ -66,14 +66,15 @@
 > - Reworked X33 strakes
 > - Removeed ModuleLiftingSurface from MD X33 wings
 
-> **Beta 3 - WIP**
-> - ☐ ~~Hope-X blanket-less texture switch~~
-> - [██████████] MD-X33 adapter
-> - [▒▒▒▒▒▒▒▒▒▒] XS1 adapter
-> - [█████████▒] Community Tech Tree support
+> **Beta 3**
+> - Added MD-X33 adapter
+> - Added Community Tech Tree support
 
-# 1.2.3.1 - Constellation Program Aeroshell
-> This will likely be its own separate mod
+# 1.2.3.1 - Constellation Program Aeroshell *(WIP)*
+> *This will be its own separate mod, i'm just putting it here for convenience*
+> - [██▒▒▒▒▒▒▒▒] Modelling
+> - [▒▒▒▒▒▒▒▒▒▒] Texturing
+
 # 1.2.4 - Lockheed Starclipper
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
