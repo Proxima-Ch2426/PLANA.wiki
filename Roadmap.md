@@ -47,28 +47,15 @@
 > - Added Testflight configs for DCY's engines for RO
 > - Added Community Category Kit support
 
-# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Beta 3)*
-> **Beta 1**
-> - Added XS1
-> - Added smaller HopeX bay part switch (prevent wing clipping)
-> - Added straightened HopeX wing part switch
-> - Added green HopeX adapter variant (colours from DAXA)
-> - Fixed MD X33 flipping issue
-> - Fixed DCY flaps' missing FAR configs for RO
-
-> **Beta 2**
-> - Added RW X33 textures
-> - Added landing gears
-> - Fixed texture glitch near bay seams
-> - Added suborbital and orbital fuel switch
-> - Added CoM switch (move CoM to belly and rearwards)
-> - Added texture mipmaps & reduced normal contrast
-> - Reworked X33 strakes
-> - Removeed ModuleLiftingSurface from MD X33 wings
-
-> **Beta 3**
-> - Added MD-X33 adapter
+# 1.2.3 - XS-1 Phantom Express / Rockwell X-33 *(Completed)*
+> - Added Phantom Express XS1
+> - Added Rockwell X-33
+> - Added HopeX bay and wing part switches
+> - Added green adapter for HopeX (for DAXA mod)
+> - Added adapter for MD X-33
 > - Added Community Tech Tree support
+> - Fixed MD X-33 control issues when landing
+> - Removed RO support
 
 # 1.2.3.1 - Constellation Program Aeroshell *(WIP)*
 > *This will be its own separate mod, i'm just putting it here for convenience*
