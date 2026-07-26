@@ -59,10 +59,12 @@
 
 # 1.2.3.1 - Constellation Program Aeroshell *(WIP)*
 > *This will be its own separate mod, i'm just putting it here for convenience*
-> - [▓▓▒▒▒▒▒▒▒▒] Modelling
+> - [▓▓▓▓▒▒▒▒▒▒] Modelling
 > - [▒▒▒▒▒▒▒▒▒▒] Texturing
 
 # 1.2.4 - Lockheed Starclipper
+> - CKAN addition
+
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
 # 1.2.7 - Terran R (Old design)
