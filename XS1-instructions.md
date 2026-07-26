@@ -1,1 +1,1 @@
-# XS1 Build and flight instructions
+# XS1 build and flight instructions
