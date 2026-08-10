@@ -57,12 +57,7 @@
 > - Fixed MD X-33 control issues when landing
 > - Removed RO support
 
-# 1.2.3.1 - Constellation Program Aeroshell *(WIP)*
-> *This will be its own separate mod, i'm just putting it here for convenience*
-> - [▓▓▓▓▓▓▓▓▓▓] Modelling
-> - [▓▓▓▓▓▒▒▒▒▒] Texturing
-
-# 1.2.4 - Lockheed Starclipper
+# 1.2.4 - Lockheed Starclipper *(WIP)*
 > - CKAN addition
 
 # 1.2.5 - Kliper
