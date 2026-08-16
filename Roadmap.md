@@ -58,7 +58,9 @@
 > - Removed RO support
 
 # 1.2.4 - Lockheed Starclipper *(WIP)*
-> - CKAN addition
+> - CKAN addition (soon)
+> - [▓▓▓▒▒▒▒▒▒▒] Modeling
+> - [▒▒▒▒▒▒▒▒▒▒] Texturing
 
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
