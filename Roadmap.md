@@ -59,8 +59,10 @@
 
 # 1.2.4 - Lockheed Starclipper *(WIP)*
 > - CKAN addition (soon)
+> - Fixed FAR configs
+> - Added VAB Organiser support
 > - [▓▓▓▓▓▓▓▓▓▒] Modeling
-> - [▓▓▓▒▒▒▒▒▒▒] Texturing
+> - [▓▓▓▓▓▒▒▒▒▒] Texturing
 
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
