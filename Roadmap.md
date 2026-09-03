@@ -65,8 +65,8 @@
 
 > Beta 2 (to do)
 > - Add internals
-> - Add folding wing
-> - Add texture variants
+> - Add folding wing (KRE semi dependency)
+> - Add texture variants (tiled nose + white ET)
 
 > CKAN addition (soon)
 
