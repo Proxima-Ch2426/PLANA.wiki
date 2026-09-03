@@ -58,11 +58,17 @@
 > - Removed RO support
 
 # 1.2.4 - Lockheed Starclipper *(WIP)*
-> - CKAN addition (soon)
+> Beta 1 (soon)
 > - Fixed FAR configs
 > - Added VAB Organiser support
-> - [▓▓▓▓▓▓▓▓▓▒] Modeling
-> - [▓▓▓▓▓▒▒▒▒▒] Texturing
+> - Added Starclipper
+
+> Beta 2 (to do)
+> - Add internals
+> - Add folding wing
+> - Add texture variants
+
+> CKAN addition (soon)
 
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
