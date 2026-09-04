@@ -57,8 +57,8 @@
 > - Fixed MD X-33 control issues when landing
 > - Removed RO support
 
-# 1.2.4 - Lockheed Starclipper *(WIP)*
-> Beta 1 (soon)
+# 1.2.4 - Lockheed Starclipper *(Beta 1)*
+> Beta 1
 > - Fixed FAR configs | Credit to Crow
 > - Added VAB Organiser support | Credit to Craig
 > - Added Starclipper
