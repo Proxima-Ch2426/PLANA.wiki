@@ -59,14 +59,15 @@
 
 # 1.2.4 - Lockheed Starclipper *(WIP)*
 > Beta 1 (soon)
-> - Fixed FAR configs
-> - Added VAB Organiser support
+> - Fixed FAR configs | Credit to Crow
+> - Added VAB Organiser support | Credit to Craig
 > - Added Starclipper
 
 > Beta 2 (to do)
 > - Add internals
 > - Add folding wing (KRE semi dependency)
 > - Add texture variants (tiled nose + white ET)
+> - Add landing gear
 
 > CKAN addition (soon)
 
