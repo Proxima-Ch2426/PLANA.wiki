@@ -64,10 +64,10 @@
 > - Added Starclipper
 
 > Beta 2 (to do)
-> - Add internals
-> - Add folding wing (KRE semi dependency)
-> - Add texture variants (tiled nose + white ET)
-> - Add landing gear
+> - ☐ Add internals
+> - 🗹 Add folding wing (KRE semi dependency)
+> - ☐ Add texture variants (tiled nose + white ET) 
+> - ☐ Add landing gear
 
 > CKAN addition (soon)
 
