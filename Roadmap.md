@@ -68,6 +68,7 @@
 > - 🗹 Add folding wing (KRE semi dependency)
 > - 🗹 Add texture variants (tiled nose + white ET) 
 > - ☐ Add landing gear
+> - 🗹 Fixed HopeX mass issues
 
 > CKAN addition (soon)
 
