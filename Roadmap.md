@@ -65,7 +65,7 @@
 
 > Beta 2 (to do)
 > - ☐ Add internals
-> - ☐ Add cruising engines
+> - 🗹 Add cruising engines
 > - 🗹 Add folding wing (KRE semi dependency)
 > - 🗹 Add texture variants (tiled nose + white ET) 
 > - 🗹 Add landing gear
