@@ -57,18 +57,10 @@
 > - Fixed MD X-33 control issues when landing
 > - Removed RO support
 
-# 1.2.4 - Lockheed Starclipper *(Beta 2)*
-> Beta 1
+# 1.2.4 - Lockheed Starclipper *(Completed)*
 > - Fixed FAR configs | Credit to Crow
 > - Added VAB Organiser support | Credit to Craig
 > - Added Starclipper
-
-> Beta 2
-> - Added internals
-> - Added cruising engines
-> - Added folding wing (KRE semi dependency)
-> - Added texture variants (tiled nose + white ET) 
-> - Added landing gear
 > - Fixed HopeX mass issues
 
 > CKAN addition (soon)
