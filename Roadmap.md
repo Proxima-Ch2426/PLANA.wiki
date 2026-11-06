@@ -66,6 +66,7 @@
 # 1.2.4.1 - Mod refactoring
 > - Fix deployable wing collider issues
 > - Fix XS1 aero issues
+> - Add LF to deployable engines
 > - Return an old partner
 
 > CKAN addition (soon)
