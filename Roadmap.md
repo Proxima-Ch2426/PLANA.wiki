@@ -63,7 +63,7 @@
 > - Added Starclipper
 > - Fixed HopeX mass issues
 
-#1.2.4.1 - Mod refactoring
+# 1.2.4.1 - Mod refactoring
 > - Fix deployable wing collider issues
 > - Fix XS1 aero issues
 > - Return an old partner
