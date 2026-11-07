@@ -62,12 +62,7 @@
 > - Added VAB Organiser support | Credit to Craig
 > - Added Starclipper
 > - Fixed HopeX mass issues
-
-# 1.2.4.1 - Mod refactoring
-> - 🗹 Fix deployable wing collider issues
-> - 🗹 Fix XS1 aero issues
-> - 🗹 Add LF to deployable engines
-> - Return an old partner
+> - Added DC-X back
 
 > CKAN addition (soon)
 
