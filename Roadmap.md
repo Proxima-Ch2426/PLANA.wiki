@@ -63,8 +63,7 @@
 > - Added Starclipper
 > - Fixed HopeX mass issues
 > - Added DC-X back
-
-> CKAN addition (soon)
+> - Added to CKAN
 
 # 1.2.5 - Kliper
 # 1.2.6 - SUSIE
