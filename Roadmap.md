@@ -65,13 +65,23 @@
 > - Added DC-X back
 > - Added to CKAN
 
-# 1.2.5 - Kliper
-# 1.2.6 - SUSIE
-# 1.2.7 - Terran R (Old design)
-# 1.2.8 - OKB-52 LKS
-# 1.2.9 - Innospace Hanbit Nano
-# 1.3.0 - MACHETE
-# 1.3.1 - HTV-X
-# 1.3.2 - Boeing HTHL RASV concept
-# 1.3.3 - Falcon XX
-# 1.3.4 -
+# 1.2.5 - Kliper *(Beta 1)*
+> - Added Kliper
+
+# 1.2.6 - NAR 161-B Shuttle
+# 1.2.7 - All HTV Variants
+### ---- Mod handover(?) ----
+Possible future additions:
+- Terran R (Old design)
+- OKB-52 LKS
+- Innospace Hanbit Nano
+- MACHETE
+- Boeing HTHL RASV Concept
+- Falcon XX
+- Kistler 1
+- HOTOL
+- X34 A and B
+- X-38
+- MAKS
+- Arc Inversion
+- X-24B
