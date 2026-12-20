@@ -65,7 +65,7 @@
 > - Added DC-X back
 > - Added to CKAN
 
-# 1.2.5 - Kliper *(Beta 1)*
+# 1.2.5 - Kliper *(Beta 2)*
 > - Added Kliper
 
 # 1.2.6 - NAR 161-B Shuttle
